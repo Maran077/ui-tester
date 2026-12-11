@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# ui-tester
-=======
 # UI-testing Studio
 
 A lightweight, Figma-inspired **visual web test automation studio** built with **Electron (`WebContentsView`) + Chrome DevTools Protocol (CDP) + TypeScript + React**.
@@ -51,4 +48,3 @@ npm start          # Build and launch Electron
 npm test           # Run unit tests (Vitest)
 npm run typecheck  # Typecheck both renderer and Electron TypeScript configs
 ```
->>>>>>> f4ff6ad (Add All files)
